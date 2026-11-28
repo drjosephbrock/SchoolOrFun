@@ -1,0 +1,275 @@
+# Music questions for SchoolOrFun (about age 7, grades 1-2).
+# Half of each Music class is listening questions made by the game; the rest come from here.
+# Format: a Q: line, 2-4 answers (mark the right one with A*:), then FACT:.
+
+Q: Which instrument do you hit with sticks?
+A: Flute
+A*: Drum
+A: Violin
+A: Trumpet
+FACT: Drums are some of the oldest instruments in the world!
+
+Q: Which instrument has black and white keys?
+A*: Piano
+A: Guitar
+A: Drum
+A: Harp
+FACT: A piano has 88 keys. When you press a key, a tiny hammer hits a string inside!
+
+Q: Which instrument has strings you strum?
+A: Drum
+A: Flute
+A*: Guitar
+A: Tuba
+FACT: Guitars usually have 6 strings. Thick strings make low sounds, and thin strings make high sounds.
+
+Q: Which instrument do you blow into?
+A: Drum
+A: Piano
+A*: Flute
+A: Guitar
+FACT: When you blow into a flute, the air inside shakes and makes music!
+
+Q: Which instrument is the biggest?
+A: Violin
+A: Recorder
+A: Triangle
+A*: Tuba
+FACT: The tuba is the biggest brass instrument. It makes deep, low sounds - BOOM, BOOM!
+
+Q: Which instrument is shaped like a triangle?
+A*: The triangle
+A: The drum
+A: The piano
+A: The flute
+FACT: The triangle goes "ting!" when you tap it with a little metal stick.
+
+Q: What do you use to play a violin?
+A: Sticks
+A*: A bow
+A: A hammer
+A: A spoon
+FACT: A violin bow is made with hair from a horse's tail!
+
+Q: What is a person who sings called?
+A: A drummer
+A*: A singer
+A: A painter
+A: A dancer
+FACT: Your voice is an instrument you take everywhere you go!
+
+Q: What do we call a big group of musicians playing together?
+A: A team
+A: A class
+A*: An orchestra
+A: A party
+FACT: An orchestra can have more than 100 musicians playing at the same time!
+
+Q: Who leads an orchestra by waving a stick?
+A: The singer
+A*: The conductor
+A: The drummer
+A: The teacher
+FACT: The conductor's stick is called a baton. It helps everyone keep the same beat.
+
+Q: Is a lion's roar a loud sound or a quiet sound?
+A*: Loud
+A: Quiet
+FACT: In music, "forte" means loud and "piano" means quiet.
+
+Q: Is a mouse's squeak a high sound or a low sound?
+A*: High
+A: Low
+FACT: Small things often make high sounds, and big things often make low sounds.
+
+Q: Is a big bear's growl a high sound or a low sound?
+A: High
+A*: Low
+FACT: Low sounds can be so deep you feel them in your tummy!
+
+Q: Is a snail fast or slow?
+A: Fast
+A*: Slow
+FACT: In music, how fast or slow a song goes is called the tempo.
+
+Q: What do we call the words of a song?
+A*: Lyrics
+A: Drums
+A: Notes
+A: Dances
+FACT: Some songs have no words at all. They are called instrumental songs.
+
+Q: What do we call the steady beat you can clap along to?
+A: The color
+A*: The beat
+A: The words
+A: The title
+FACT: Your heart has a beat too! Put your hand on your chest and feel it.
+
+Q: What is a lullaby?
+A: A loud marching song
+A*: A soft song to help you sleep
+A: A song about food
+A: A dance
+FACT: People all over the world sing lullabies to babies.
+
+Q: How many lines are on a music staff?
+A: 3
+A*: 5
+A: 7
+A: 10
+FACT: Music notes sit on the lines and spaces of the staff, like birds on wires!
+
+Q: What do musicians read to know what to play?
+A: Maps
+A*: Music notes
+A: Recipes
+A: Comics
+FACT: Written music is like a secret code that musicians everywhere can read.
+
+Q: Which of these makes music by shaking?
+A*: Maracas
+A: Piano
+A: Flute
+A: Trumpet
+FACT: Maracas are filled with beans or beads that rattle when you shake them.
+
+Q: What do you call a song sung by one person alone?
+A*: A solo
+A: A choir
+A: A band
+A: A team
+FACT: "Solo" means "alone". A duet is two people singing together!
+
+Q: What do we call a group of people who sing together?
+A: A band
+A*: A choir
+A: A team
+A: A crowd
+FACT: In a choir, some people sing high parts and some sing low parts.
+
+Q: Which animal is famous for singing?
+A: Fish
+A*: Bird
+A: Turtle
+A: Snail
+FACT: Some birds learn their songs by listening to grown-up birds, just like you!
+
+Q: Which instrument is made of metal and you blow into it?
+A: Drum
+A*: Trumpet
+A: Guitar
+A: Piano
+FACT: Trumpet players buzz their lips to make a sound - like a buzzing bee!
+
+Q: Which instrument has the most strings?
+A: Guitar
+A: Violin
+A*: Harp
+A: Ukulele
+FACT: A big harp can have 47 strings! You play it by plucking with your fingers.
+
+Q: What do the letters "do, re, mi" help you sing?
+A*: Notes going up a scale
+A: The alphabet
+A: Numbers
+A: Animal sounds
+FACT: Do, re, mi, fa, so, la, ti, do! That's a scale of 8 notes.
+
+Q: Clapping, stomping, and snapping are all ways to make...
+A: Food
+A*: Rhythm
+A: Pictures
+A: Rain
+FACT: Rhythm is a pattern of long and short sounds. Try clapping your name!
+
+Q: Which of these is a quiet sound?
+A: A fire truck
+A*: A whisper
+A: A drum
+A: Thunder
+FACT: Being able to play quietly is just as important as playing loudly!
+
+Q: What do you call the person who writes music?
+A: A builder
+A*: A composer
+A: A doctor
+A: A chef
+FACT: Mozart started writing music when he was only 5 years old!
+
+Q: How many players are in a duet?
+A: 1
+A*: 2
+A: 3
+A: 4
+FACT: Solo is 1, duet is 2, and trio is 3!
+
+Q: Which instrument has a long slide you push in and out?
+A: Flute
+A*: Trombone
+A: Drum
+A: Harp
+FACT: Moving the trombone's slide makes the notes go up and down - wooo-oop!
+
+Q: What do we call a song everyone sings for a country?
+A: A lullaby
+A*: An anthem
+A: A cartoon
+A: A jingle
+FACT: People often stand up when their country's anthem is played.
+
+Q: What is a xylophone made of?
+A: Strings
+A*: Bars you hit with mallets
+A: Pipes you blow into
+A: Bells you shake
+FACT: Short bars on a xylophone make high notes. Long bars make low notes!
+
+Q: When you dance, what are you moving to?
+A*: The music
+A: The weather
+A: A book
+A: A map
+FACT: Dancing helps your body and brain feel the beat!
+
+Q: Which instrument is played with a pick?
+A: Drum
+A*: Guitar
+A: Flute
+A: Tuba
+FACT: A guitar pick is a small, flat piece of plastic for strumming strings.
+
+Q: What is a band?
+A*: A group of people who play music together
+A: A kind of hat
+A: A type of food
+A: A sport
+FACT: A rubber band can make music too! Stretch it and pluck it - twang!
+
+Q: What happens when you sing louder?
+A: The song gets slower
+A*: The sound gets bigger
+A: The song ends
+A: The notes disappear
+FACT: Loud sounds make big shakes in the air, and soft sounds make small ones.
+
+Q: What does a metronome do?
+A*: Ticks to help you keep the beat
+A: Plays a whole song
+A: Tunes a drum
+A: Writes music
+FACT: A metronome goes tick, tock, tick, tock - like a clock that keeps the beat!
+
+Q: What do you call music with no singing, just instruments?
+A: A poem
+A*: Instrumental music
+A: A lullaby
+A: A choir
+FACT: Lots of movie music is instrumental. It tells you how to feel without any words!
+
+Q: What do you sing on someone's birthday?
+A: The ABC song
+A*: Happy Birthday
+A: A lullaby
+A: The anthem
+FACT: "Happy Birthday" is one of the most-sung songs in the whole world!

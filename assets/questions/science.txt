@@ -1,0 +1,283 @@
+# Science questions for SchoolOrFun (about age 7, grades 1-2).
+# Format: a Q: line, 2-4 answers (mark the right one with A*:), then FACT:.
+# Leave a blank line between questions. Lines starting with # are ignored.
+
+Q: How many legs does a spider have?
+A: 4
+A: 6
+A*: 8
+A: 10
+FACT: Spiders are not bugs! Bugs have 6 legs. Spiders have 8.
+
+Q: How many legs does an insect, like an ant, have?
+A: 4
+A*: 6
+A: 8
+A: 100
+FACT: All insects have 6 legs. Bees, ants, and butterflies are all insects!
+
+Q: What do plants need to grow?
+A: Candy and juice
+A*: Sun and water
+A: Toys and blankets
+A: Snow and ice
+FACT: Plants make their own food using sunlight. That's a plant superpower!
+
+Q: What do we call water when it freezes?
+A: Steam
+A*: Ice
+A: Rain
+A: Mud
+FACT: Ice floats in water. That's why ice cubes bob at the top of your cup!
+
+Q: What do we call a baby frog?
+A: A puppy
+A: A cub
+A*: A tadpole
+A: A chick
+FACT: Tadpoles live in water and swim with a tail. They grow legs and turn into frogs!
+
+Q: What does a caterpillar turn into?
+A: A bee
+A*: A butterfly
+A: A bird
+A: A worm
+FACT: A caterpillar makes a hard shell called a chrysalis, then comes out as a butterfly!
+
+Q: Which animal has a long trunk?
+A: Giraffe
+A*: Elephant
+A: Zebra
+A: Lion
+FACT: An elephant uses its trunk to smell, drink, and even give hugs!
+
+Q: What is the closest star to Earth?
+A: The Moon
+A*: The Sun
+A: Mars
+A: The North Star
+FACT: The Sun is a star! It looks big because it is much closer than other stars.
+
+Q: Which part of a plant is under the ground?
+A: The flower
+A: The leaf
+A*: The roots
+A: The fruit
+FACT: Roots drink up water from the soil and hold the plant in place.
+
+Q: Which sense do you use your nose for?
+A: Seeing
+A: Hearing
+A*: Smelling
+A: Tasting
+FACT: You have 5 senses: seeing, hearing, smelling, tasting, and touching.
+
+Q: Which sense do you use your ears for?
+A*: Hearing
+A: Tasting
+A: Seeing
+A: Touching
+FACT: Your ears also help you keep your balance!
+
+Q: What do bees make?
+A: Milk
+A*: Honey
+A: Jam
+A: Bread
+FACT: Bees make honey from the sweet juice inside flowers, called nectar.
+
+Q: What covers a bird's body?
+A: Fur
+A: Scales
+A*: Feathers
+A: Shells
+FACT: Only birds have feathers. Feathers keep them warm and help them fly.
+
+Q: What covers a fish's body?
+A*: Scales
+A: Feathers
+A: Fur
+A: Leaves
+FACT: Fish breathe underwater with gills instead of lungs.
+
+Q: Which season is the coldest?
+A: Summer
+A: Spring
+A: Fall
+A*: Winter
+FACT: In some places it snows in winter. Every snowflake has 6 sides!
+
+Q: In which season do many leaves change color and fall?
+A: Spring
+A: Summer
+A*: Fall
+A: Winter
+FACT: Leaves turn red, orange, and yellow in fall. That's why fall is also called autumn!
+
+Q: What do we call it when water falls from clouds?
+A*: Rain
+A: Wind
+A: Thunder
+A: Fog
+FACT: Clouds are made of tiny drops of water. When the drops get big and heavy, they fall as rain!
+
+Q: What do you see in the sky after rain when the Sun comes out?
+A: A moon
+A*: A rainbow
+A: A comet
+A: Snow
+FACT: A rainbow has 7 colors: red, orange, yellow, green, blue, indigo, and violet.
+
+Q: Which animal hops and carries its baby in a pouch?
+A: Bear
+A*: Kangaroo
+A: Monkey
+A: Horse
+FACT: A baby kangaroo is called a joey. It is as small as a jelly bean when it is born!
+
+Q: Which of these is a mammal?
+A: Shark
+A: Frog
+A*: Dog
+A: Lizard
+FACT: Mammals have hair or fur, and mother mammals feed their babies milk. You are a mammal too!
+
+Q: What does a magnet stick to?
+A: Wood
+A: Paper
+A*: Some metals, like iron
+A: Plastic
+FACT: The Earth is like a giant magnet. That's how a compass knows which way is north!
+
+Q: What shape is the Earth?
+A: Flat like a pancake
+A*: Round like a ball
+A: A square
+A: A triangle
+FACT: Astronauts in space can see that the Earth is round, with lots of blue ocean.
+
+Q: What do we breathe in to stay alive?
+A: Water
+A*: Air
+A: Sand
+A: Smoke
+FACT: The air we breathe has oxygen in it. Trees and plants help make oxygen!
+
+Q: What gives us light during the day?
+A: The Moon
+A*: The Sun
+A: Lamps
+A: Stars
+FACT: The Moon has no light of its own. It shines because sunlight bounces off it!
+
+Q: Which animal sleeps all winter long?
+A*: Bear
+A: Dog
+A: Cow
+A: Chicken
+FACT: A long winter sleep is called hibernation. Bears eat a lot in fall to get ready!
+
+Q: Where does a fish live?
+A: In a nest
+A*: In water
+A: In a cave
+A: In a tree
+FACT: Some fish live in salty oceans and some live in fresh rivers and lakes.
+
+Q: What part of your body pumps blood?
+A: Your lungs
+A: Your stomach
+A*: Your heart
+A: Your brain
+FACT: Your heart is about the size of your fist, and it beats all day and all night!
+
+Q: What do your lungs help you do?
+A*: Breathe
+A: Eat
+A: See
+A: Walk
+FACT: When you breathe in, your lungs fill up like balloons!
+
+Q: Which is the biggest animal in the world?
+A: Elephant
+A*: Blue whale
+A: Giraffe
+A: Shark
+FACT: A blue whale is longer than two school buses. Its heart is as big as a small car!
+
+Q: Which animal is the tallest?
+A: Elephant
+A: Horse
+A*: Giraffe
+A: Camel
+FACT: A giraffe's tongue is dark blue-purple and as long as your arm!
+
+Q: What do cows give us to drink?
+A: Juice
+A*: Milk
+A: Water
+A: Soda
+FACT: Milk helps build strong bones and teeth.
+
+Q: What do chickens lay?
+A: Apples
+A*: Eggs
+A: Rocks
+A: Seeds
+FACT: A mother hen turns her eggs over many times a day to keep them warm all over.
+
+Q: What is a seed?
+A*: Something a new plant can grow from
+A: A tiny rock
+A: A kind of bug
+A: A drop of rain
+FACT: A giant oak tree starts out as a tiny acorn seed!
+
+Q: What happens to ice when it gets warm?
+A: It gets bigger
+A*: It melts into water
+A: It turns into sand
+A: Nothing
+FACT: Water can be a solid (ice), a liquid (water), or a gas (steam).
+
+Q: Which planet do we live on?
+A: Mars
+A: Jupiter
+A*: Earth
+A: Saturn
+FACT: Earth is the only planet we know of with plants, animals, and people.
+
+Q: Which planet has big rings around it?
+A: Earth
+A*: Saturn
+A: Mars
+A: Mercury
+FACT: Saturn's rings are made of ice and rock. Some pieces are as small as sand, and some are as big as a house!
+
+Q: What do we call a group of stars that makes a picture in the sky?
+A*: A constellation
+A: A planet
+A: A rainbow
+A: A cloud
+FACT: The Big Dipper is a group of stars that looks like a giant spoon!
+
+Q: How do baby birds come into the world?
+A: They grow on trees
+A*: They hatch from eggs
+A: They fall from clouds
+A: They come from seeds
+FACT: A baby bird has a tiny "egg tooth" on its beak to help it break out of its shell.
+
+Q: What do you call an animal that eats only plants?
+A*: A herbivore
+A: A carnivore
+A: A dinosaur
+A: A robot
+FACT: Cows, rabbits, and elephants are herbivores. Lions are carnivores - they eat meat.
+
+Q: Which of these floats on water?
+A: A rock
+A: A coin
+A*: A rubber duck
+A: A key
+FACT: Things that are light for their size, like a duck toy or a leaf, can float!

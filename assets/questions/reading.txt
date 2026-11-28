@@ -1,0 +1,283 @@
+# Reading questions for SchoolOrFun (about age 7, grades 1-2).
+# Format: a Q: line, 2-4 answers (mark the right one with A*:), then FACT:.
+# Leave a blank line between questions. Lines starting with # are ignored.
+
+Q: Which word rhymes with "cat"?
+A: Dog
+A*: Hat
+A: Cup
+A: Sun
+FACT: Rhyming words end with the same sound, like cat, hat, bat, and mat!
+
+Q: Which word rhymes with "bee"?
+A*: Tree
+A: Bug
+A: Fly
+A: Bed
+FACT: Bee, tree, see, and three all rhyme. Can you think of another one?
+
+Q: Which word rhymes with "cake"?
+A: Pie
+A: Cook
+A*: Lake
+A: Cat
+FACT: Lots of poems and songs use rhymes to make them fun to say.
+
+Q: What is the opposite of "hot"?
+A: Warm
+A*: Cold
+A: Big
+A: Wet
+FACT: Opposites are words that mean very different things, like up and down.
+
+Q: What is the opposite of "big"?
+A*: Small
+A: Tall
+A: Huge
+A: Round
+FACT: Little, tiny, and small are all words that mean "not big".
+
+Q: What is the opposite of "happy"?
+A: Glad
+A: Funny
+A*: Sad
+A: Silly
+FACT: Words that mean almost the same thing, like happy and glad, are called synonyms.
+
+Q: What is the opposite of "up"?
+A: Over
+A*: Down
+A: In
+A: Top
+FACT: In, out, up, and down are tiny words, but we use them all the time!
+
+Q: Which letter does "ball" start with?
+A: D
+A: P
+A*: B
+A: L
+FACT: The letters b and d look alike. Tip: a "b" has a bat, then a ball!
+
+Q: Which letter does "sun" start with?
+A*: S
+A: C
+A: Z
+A: U
+FACT: The letter S makes a sound like a snake: sssss!
+
+Q: Which word starts with the same sound as "fish"?
+A: Dish
+A*: Frog
+A: Ship
+A: Hat
+FACT: Fish and frog both start with the "fff" sound.
+
+Q: Which of these is a vowel?
+A: B
+A*: A
+A: T
+A: M
+FACT: The vowels are A, E, I, O, and U. Every word has at least one vowel sound!
+
+Q: How do you write more than one "dog"?
+A: Doges
+A*: Dogs
+A: Doggies
+A: Dogz
+FACT: To make most words mean "more than one", just add an S!
+
+Q: How do you write more than one "box"?
+A: Boxs
+A*: Boxes
+A: Boxen
+A: Boxies
+FACT: Words that end in x, s, sh, or ch usually add "es": boxes, buses, dishes!
+
+Q: What mark goes at the end of a question?
+A: .
+A: !
+A*: ?
+A: ,
+FACT: A question mark shows that someone is asking something. Is this fun? Yes!
+
+Q: What mark goes at the end of an excited sentence, like "We won"?
+A: ?
+A*: !
+A: ,
+A: .
+FACT: An exclamation mark shows big feelings, like surprise or joy!
+
+Q: Which word should always start with a capital letter?
+A: dog
+A: house
+A*: Your name
+A: tree
+FACT: Names of people and places, like Sam and Texas, always start with a capital letter.
+
+Q: Which word is a naming word (a noun)?
+A: Run
+A: Fast
+A*: Apple
+A: Blue
+FACT: A noun names a person, place, or thing - like teacher, park, or apple.
+
+Q: Which word is an action word (a verb)?
+A: Chair
+A*: Jump
+A: Red
+A: Happy
+FACT: Verbs tell what someone does: jump, run, sing, and read!
+
+Q: Which word describes a color?
+A: Run
+A*: Green
+A: Desk
+A: Sing
+FACT: Words that describe things, like green, soft, or tiny, are called adjectives.
+
+Q: Which word comes first in ABC order?
+A: Dog
+A*: Apple
+A: Cat
+A: Bat
+FACT: ABC order means putting words in the same order as the alphabet.
+
+Q: How many letters are in the alphabet?
+A: 20
+A*: 26
+A: 30
+A: 52
+FACT: The alphabet has 26 letters. The first is A and the last is Z.
+
+Q: What letter comes after "M" in the alphabet?
+A: L
+A*: N
+A: O
+A: P
+FACT: L-M-N-O-P goes so fast in the ABC song that it sounds like one word!
+
+Q: How many claps (syllables) are in "ba-na-na"?
+A: 1
+A: 2
+A*: 3
+A: 4
+FACT: You can count syllables by clapping as you say a word. Ba (clap) na (clap) na (clap)!
+
+Q: How many claps (syllables) are in "dog"?
+A*: 1
+A: 2
+A: 3
+A: 4
+FACT: Short words like dog, cat, and sun have just one syllable.
+
+Q: Which two words make the word "sunflower"?
+A*: Sun + flower
+A: Sunf + lower
+A: Sun + flow
+A: Su + nflower
+FACT: Two words joined together make a compound word, like rainbow and cupcake!
+
+Q: Which two words make the word "cupcake"?
+A: Cu + pcake
+A*: Cup + cake
+A: Cupc + ake
+A: Cake + cup
+FACT: Football, snowman, and toothbrush are compound words too!
+
+Q: In "Goldilocks and the Three Bears", whose porridge was just right?
+A: Papa Bear's
+A: Mama Bear's
+A*: Baby Bear's
+A: Nobody's
+FACT: Many fairy tales use the number three: three bears, three pigs, three wishes!
+
+Q: In "The Three Little Pigs", which house did the wolf NOT blow down?
+A: The straw house
+A: The stick house
+A*: The brick house
+A: The tree house
+FACT: The third pig worked the hardest, and his strong brick house kept everyone safe.
+
+Q: Who wrote the book, and whose name is on the cover?
+A*: The author
+A: The reader
+A: The teacher
+A: The librarian
+FACT: The person who draws the pictures in a book is called the illustrator.
+
+Q: Where can you borrow books for free?
+A: A bakery
+A*: A library
+A: A zoo
+A: A bank
+FACT: Libraries lend books, movies, and games. Some even have story time!
+
+Q: What do we call the people or animals in a story?
+A: Pages
+A*: Characters
+A: Titles
+A: Chapters
+FACT: You are the main character in this game!
+
+Q: What is the title of a book?
+A: The last page
+A*: The name of the book
+A: The pictures
+A: The price
+FACT: You can usually find the title in big letters on the front cover.
+
+Q: Which word means the same as "big"?
+A: Tiny
+A*: Large
+A: Short
+A: Thin
+FACT: Large, huge, and giant all mean big. Giant is the biggest-sounding of all!
+
+Q: Which word means the same as "fast"?
+A*: Quick
+A: Slow
+A: Sleepy
+A: Soft
+FACT: A cheetah is so quick, it can run as fast as a car on the highway!
+
+Q: Which word is spelled correctly?
+A: Frend
+A*: Friend
+A: Freind
+A: Frenid
+FACT: A trick for "friend": a friend is there to the END. F-r-i-END!
+
+Q: Which way of spelling "because" is right?
+A: Becuz
+A: Becuase
+A*: Because
+A: Becauze
+FACT: "Because" tells why: I smile because I like school!
+
+Q: Read: "Sam has a red ball." What color is the ball?
+A: Blue
+A*: Red
+A: Green
+A: Yellow
+FACT: Good readers look back at the words to find the answer.
+
+Q: Read: "Mia ran to the park to play on the swings." Where did Mia go?
+A: The store
+A: School
+A*: The park
+A: The beach
+FACT: Asking "Who? What? Where?" helps you understand a story.
+
+Q: Read: "The dog was wet and muddy after the rain." Why was the dog muddy?
+A: It took a bath
+A*: It was out in the rain
+A: It ate mud pie
+A: It was sleeping
+FACT: Clues in a story help us figure out why things happen.
+
+Q: Which sentence is written correctly?
+A: the cat is big.
+A*: The cat is big.
+A: The cat is big
+A: the cat is big
+FACT: A sentence starts with a capital letter and ends with a mark like a period.

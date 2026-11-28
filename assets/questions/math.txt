@@ -1,0 +1,101 @@
+# Math questions for SchoolOrFun (about age 7, grades 1-2).
+# Most Math class questions are made by the game; two per class come from here.
+# Format: a Q: line, 2-4 answers (mark the right one with A*:), then FACT:.
+
+Q: How many sides does a triangle have?
+A: 2
+A*: 3
+A: 4
+A: 5
+FACT: "Tri" means three. A tricycle has three wheels too!
+
+Q: How many sides does a square have?
+A: 3
+A*: 4
+A: 5
+A: 6
+FACT: All four sides of a square are the same length.
+
+Q: Which shape has no corners?
+A: Square
+A: Triangle
+A*: Circle
+A: Rectangle
+FACT: A circle is perfectly round. Wheels are circles so they can roll!
+
+Q: How many days are in one week?
+A: 5
+A*: 7
+A: 10
+A: 12
+FACT: The days of the week are Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday.
+
+Q: How many months are in one year?
+A: 10
+A*: 12
+A: 7
+A: 30
+FACT: The shortest month is February. It has 28 days most years.
+
+Q: How many minutes are in one hour?
+A: 10
+A: 30
+A*: 60
+A: 100
+FACT: One hour is 60 minutes, and one minute is 60 seconds!
+
+Q: How many cents is one dime worth?
+A: 1
+A: 5
+A*: 10
+A: 25
+FACT: The dime is the smallest US coin, but it is worth more than a penny or a nickel!
+
+Q: How many pennies make one nickel?
+A: 2
+A*: 5
+A: 10
+A: 25
+FACT: A penny is 1 cent and a nickel is 5 cents.
+
+Q: How many is a dozen?
+A: 10
+A*: 12
+A: 20
+A: 6
+FACT: Eggs often come in a carton of 12 - that's one dozen!
+
+Q: Which number is the smallest?
+A: 9
+A: 12
+A*: 3
+A: 7
+FACT: Zero is even smaller than 3. It means "none at all"!
+
+Q: How many wheels does a bicycle have?
+A*: 2
+A: 3
+A: 4
+A: 1
+FACT: "Bi" means two. A bicycle has 2 wheels, and a unicycle has just 1!
+
+Q: How many sides does a hexagon have?
+A: 4
+A: 5
+A*: 6
+A: 8
+FACT: Honeybees build their honeycomb out of little hexagons!
+
+Q: What is half of a pizza cut into 8 slices?
+A: 2 slices
+A*: 4 slices
+A: 6 slices
+A: 8 slices
+FACT: Half means two equal parts. Sharing half and half is fair!
+
+Q: What time is it when the clock's hands both point to 12 at lunchtime?
+A*: Noon
+A: Midnight
+A: Bedtime
+A: Breakfast time
+FACT: 12 o'clock in the day is called noon. 12 o'clock at night is midnight.
